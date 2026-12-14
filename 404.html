@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es-MX" class="dark" data-palette="a">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 · Página no encontrada | alanpolo.dev</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#050714">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      try {
+        if (localStorage.getItem('theme') === 'light') root.classList.remove('dark');
+        var palette = localStorage.getItem('palette');
+        if (palette && /^[abcd]$/.test(palette)) root.setAttribute('data-palette', palette);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="bg-glow pointer-events-none fixed inset-0 -z-20" aria-hidden="true"></div>
+  <main class="grid min-h-dvh place-items-center px-6 text-center">
+    <div>
+      <p class="font-mono text-sm text-accent-600 dark:text-accent-300">HTTP/1.1 404 Not Found</p>
+      <h1 class="section-title mt-4 !text-8xl sm:!text-9xl">404</h1>
+      <p class="mt-4 text-xl font-semibold text-ink-900 dark:text-white">Esta página no existe… todavía.</p>
+      <p class="mx-auto mt-3 max-w-md text-slate-600 dark:text-slate-400">Puede que el enlace esté mal escrito o que la página se haya movido. Lo que sí existe es mi portafolio.</p>
+      <a href="/" class="btn-led mt-8">Volver al inicio</a>
+    </div>
+  </main>
+</body>
+</html>

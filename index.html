@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="es-MX" class="no-js dark is-muted" data-palette="a">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alan Polo Meneses | Desarrollador Web Full Stack en Tlaxcala, México</title>
+  <meta name="description" content="Alan Polo Meneses, desarrollador web full stack. Tiendas en línea, sistemas a la medida y paneles de administración para negocios, con Java, Spring Boot y Tailwind CSS.">
+  <meta name="author" content="Alan Polo Meneses">
+  <meta name="theme-color" content="#050714">
+  <link rel="canonical" href="https://alanpolo.dev/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:url" content="https://alanpolo.dev/">
+  <meta property="og:title" content="Alan Polo Meneses | Desarrollador Web Full Stack">
+  <meta property="og:description" content="Tiendas en línea y sistemas a la medida para negocios, rápidos y seguros. Si es difícil, es para mí.">
+  <meta property="og:image:alt" content="Alan Polo Meneses, desarrollador web full stack">
+  <meta property="og:image" content="https://alanpolo.dev/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/jakarta-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.remove('no-js');
+      try {
+        if (localStorage.getItem('theme') === 'light') root.classList.remove('dark');
+        var palette = localStorage.getItem('palette');
+        if (palette && /^[abcd]$/.test(palette)) root.setAttribute('data-palette', palette);
+        if (localStorage.getItem('sound') !== 'on') root.classList.add('is-muted');
+      } catch (e) {}
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Alan Polo Meneses",
+    "url": "https://alanpolo.dev/",
+    "image": "https://alanpolo.dev/assets/img/alan-polo-800.jpg",
+    "jobTitle": "Desarrollador Web Full Stack",
+    "knowsAbout": ["Desarrollo web", "Java", "Spring Boot", "Spring Security", "Spring Data JPA", "PostgreSQL", "MySQL", "Tailwind CSS", "Docker", "Nginx", "AWS S3"]
+  }
+  </script>
+</head>
+
+<body>
+  <div class="bg-glow pointer-events-none fixed inset-0 -z-20" aria-hidden="true"></div>
+  <div class="pointer-events-none fixed inset-0 -z-10 overflow-hidden" aria-hidden="true">
+    <span class="particle particle-b" style="--x:45.3%;--s:4px;--d:29.7s;--delay:-25.0s;--drift:17px;--o:0.63"></span>
+    <span class="particle particle-a" style="--x:58.6%;--s:2px;--d:28.9s;--delay:-15.2s;--drift:38px;--o:0.76"></span>
+    <span class="particle particle-b" style="--x:10.2%;--s:3px;--d:18.3s;--delay:-17.2s;--drift:-35px;--o:0.67"></span>
+    <span class="particle particle-a" style="--x:39.8%;--s:3px;--d:26.5s;--delay:-19.7s;--drift:-20px;--o:0.68"></span>
+    <span class="particle particle-b" style="--x:82.5%;--s:2px;--d:17.0s;--delay:-6.1s;--drift:-10px;--o:0.67"></span>
+    <span class="particle particle-a" style="--x:77.3%;--s:3px;--d:23.0s;--delay:-27.0s;--drift:26px;--o:0.51"></span>
+    <span class="particle particle-b" style="--x:29.8%;--s:2px;--d:26.6s;--delay:-14.6s;--drift:-5px;--o:0.58"></span>
+    <span class="particle particle-a" style="--x:55.0%;--s:2px;--d:27.3s;--delay:-10.1s;--drift:-11px;--o:0.63"></span>
+    <span class="particle particle-b" style="--x:3.9%;--s:4px;--d:28.3s;--delay:-12.8s;--drift:-3px;--o:0.57"></span>
+    <span class="particle particle-a" style="--x:94.9%;--s:2px;--d:19.4s;--delay:-29.7s;--drift:-34px;--o:0.61"></span>
+    <span class="particle particle-b" style="--x:97.1%;--s:3px;--d:22.7s;--delay:-18.1s;--drift:-15px;--o:0.75"></span>
+    <span class="particle particle-a" style="--x:27.4%;--s:2px;--d:21.0s;--delay:-0.5s;--drift:12px;--o:0.74"></span>
+    <span class="particle particle-b" style="--x:12.6%;--s:2px;--d:27.3s;--delay:-0.4s;--drift:19px;--o:0.76"></span>
+    <span class="particle particle-a" style="--x:18.4%;--s:4px;--d:19.0s;--delay:-16.3s;--drift:-24px;--o:0.59"></span>
+    <span class="particle particle-b" style="--x:38.6%;--s:3px;--d:22.7s;--delay:-6.8s;--drift:-6px;--o:0.79"></span>
+    <span class="particle particle-a" style="--x:96.5%;--s:4px;--d:20.9s;--delay:-28.3s;--drift:-14px;--o:0.48"></span>
+    <span class="particle particle-b" style="--x:98.6%;--s:4px;--d:26.3s;--delay:-3.2s;--drift:-22px;--o:0.5"></span>
+    <span class="particle particle-a" style="--x:26.3%;--s:4px;--d:21.3s;--delay:-9.5s;--drift:-31px;--o:0.43"></span>
+    <span class="particle particle-b" style="--x:21.5%;--s:2px;--d:16.2s;--delay:-11.8s;--drift:39px;--o:0.6"></span>
+    <span class="particle particle-a" style="--x:95.0%;--s:3px;--d:29.3s;--delay:-4.3s;--drift:9px;--o:0.48"></span>
+    <span class="particle particle-b" style="--x:16.1%;--s:2px;--d:29.1s;--delay:-8.0s;--drift:-16px;--o:0.47"></span>
+    <span class="particle particle-a" style="--x:62.6%;--s:4px;--d:19.1s;--delay:-30.4s;--drift:21px;--o:0.67"></span>
+    <span class="particle particle-b" style="--x:42.3%;--s:2px;--d:17.7s;--delay:-16.4s;--drift:-8px;--o:0.51"></span>
+    <span class="particle particle-a" style="--x:70.0%;--s:3px;--d:22.7s;--delay:-29.0s;--drift:22px;--o:0.53"></span>
+    <span class="particle particle-b" style="--x:18.2%;--s:2px;--d:18.0s;--delay:-15.3s;--drift:38px;--o:0.68"></span>
+    <span class="particle particle-a" style="--x:28.5%;--s:2px;--d:28.0s;--delay:-2.2s;--drift:12px;--o:0.6"></span>
+    <span class="particle particle-b" style="--x:6.9%;--s:2px;--d:20.5s;--delay:-17.0s;--drift:-24px;--o:0.44"></span>
+    <span class="particle particle-a" style="--x:14.6%;--s:3px;--d:31.7s;--delay:-21.0s;--drift:26px;--o:0.66"></span>
+    <span class="particle particle-b" style="--x:14.8%;--s:2px;--d:30.8s;--delay:-15.2s;--drift:5px;--o:0.72"></span>
+    <span class="particle particle-a" style="--x:95.4%;--s:2px;--d:25.6s;--delay:-2.4s;--drift:-32px;--o:0.73"></span>
+    <span class="particle particle-b" style="--x:32.3%;--s:2px;--d:17.2s;--delay:-17.5s;--drift:-35px;--o:0.81"></span>
+    <span class="particle particle-a" style="--x:73.2%;--s:2px;--d:28.7s;--delay:-29.3s;--drift:5px;--o:0.44"></span>
+    <span class="particle particle-b" style="--x:47.4%;--s:2px;--d:29.9s;--delay:-13.3s;--drift:-37px;--o:0.79"></span>
+    <span class="particle particle-a" style="--x:57.1%;--s:4px;--d:26.6s;--delay:-12.1s;--drift:-39px;--o:0.67"></span>
+    <span class="particle particle-b" style="--x:8.9%;--s:2px;--d:31.9s;--delay:-28.2s;--drift:2px;--o:0.57"></span>
+    <span class="particle particle-a" style="--x:73.0%;--s:4px;--d:23.3s;--delay:-14.8s;--drift:29px;--o:0.44"></span>
+    <span class="particle particle-b" style="--x:74.5%;--s:2px;--d:21.0s;--delay:-2.8s;--drift:-38px;--o:0.5"></span>
+    <span class="particle particle-a" style="--x:69.4%;--s:3px;--d:28.5s;--delay:-21.1s;--drift:22px;--o:0.52"></span>
+    <span class="particle particle-b" style="--x:2.1%;--s:3px;--d:18.3s;--delay:-19.6s;--drift:26px;--o:0.48"></span>
+    <span class="particle particle-a" style="--x:89.8%;--s:3px;--d:24.0s;--delay:-7.7s;--drift:11px;--o:0.7"></span>
+    <span class="particle particle-b" style="--x:20.5%;--s:3px;--d:28.9s;--delay:-24.1s;--drift:-15px;--o:0.8"></span>
+    <span class="particle particle-a" style="--x:38.7%;--s:4px;--d:30.7s;--delay:-6.7s;--drift:-23px;--o:0.62"></span>
+    <span class="particle particle-b" style="--x:83.0%;--s:2px;--d:27.4s;--delay:-30.4s;--drift:-5px;--o:0.77"></span>
+    <span class="particle particle-a" style="--x:12.1%;--s:3px;--d:20.4s;--delay:-6.9s;--drift:12px;--o:0.57"></span>
+    <span class="particle particle-b" style="--x:52.0%;--s:3px;--d:27.5s;--delay:-26.9s;--drift:39px;--o:0.6"></span>
+    <span class="particle particle-a" style="--x:8.3%;--s:2px;--d:20.4s;--delay:-19.4s;--drift:-5px;--o:0.66"></span>
+    <span class="particle particle-b" style="--x:31.3%;--s:4px;--d:16.3s;--delay:-4.3s;--drift:18px;--o:0.49"></span>
+    <span class="particle particle-a" style="--x:76.4%;--s:3px;--d:19.8s;--delay:-4.5s;--drift:-34px;--o:0.84"></span>
+    <span class="particle particle-b" style="--x:12.3%;--s:2px;--d:26.1s;--delay:-21.0s;--drift:7px;--o:0.83"></span>
+    <span class="particle particle-a" style="--x:68.1%;--s:2px;--d:29.2s;--delay:-8.2s;--drift:-39px;--o:0.74"></span>
+    <span class="particle particle-b" style="--x:53.4%;--s:2px;--d:18.9s;--delay:-8.7s;--drift:4px;--o:0.64"></span>
+    <span class="particle particle-a" style="--x:93.8%;--s:4px;--d:25.8s;--delay:-24.2s;--drift:10px;--o:0.78"></span>
+    <span class="particle particle-b" style="--x:69.6%;--s:2px;--d:17.4s;--delay:-29.8s;--drift:9px;--o:0.46"></span>
+    <span class="particle particle-a" style="--x:45.4%;--s:2px;--d:22.0s;--delay:-18.2s;--drift:24px;--o:0.76"></span>
+    <span class="particle particle-b" style="--x:93.5%;--s:3px;--d:21.2s;--delay:-31.4s;--drift:-28px;--o:0.72"></span>
+    <span class="particle particle-a" style="--x:81.2%;--s:2px;--d:19.4s;--delay:-28.8s;--drift:-29px;--o:0.84"></span>
+  </div>
+
+  <a href="#contenido" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-ink-900">Saltar al contenido</a>
+
+  <header id="nav" class="fixed inset-x-0 top-0 z-50">
+    <nav class="container-x flex h-16 items-center justify-between gap-3 sm:h-20" aria-label="Principal">
+      <a href="#inicio" class="group flex items-center gap-2.5" aria-label="alanpolo.dev, volver al inicio">
+        <span class="led led-hover grid size-9 place-items-center rounded-xl bg-ink-900 font-display text-sm font-extrabold text-white shadow-[0_0_18px_-4px_rgb(var(--g1)/0.7)] dark:bg-ink-800"><span class="text-led-gradient">AP</span></span>
+        <span class="font-display text-lg font-extrabold tracking-tight text-ink-900 transition group-hover:-translate-y-0.5 dark:text-white">alanpolo<span class="text-led-gradient">.dev</span></span>
+      </a>
+
+      <div class="hidden items-center gap-5 xl:flex">
+        <a href="#inicio" class="nav-link text-sm font-medium text-slate-600 dark:text-slate-300">Inicio</a>
+        <a href="#sobre-mi" class="nav-link text-sm font-medium text-slate-600 dark:text-slate-300">Sobre mí</a>
+        <a href="#lo-que-hago" class="nav-link text-sm font-medium text-slate-600 dark:text-slate-300">Lo que hago</a>
+        <a href="#tecnologias" class="nav-link text-sm font-medium text-slate-600 dark:text-slate-300">Mis tecnologías</a>
+        <a href="#proyectos" class="nav-link text-sm font-medium text-slate-600 dark:text-slate-300">Proyectos</a>
+        <a href="#cv" class="nav-link text-sm font-medium text-slate-600 dark:text-slate-300">CV</a>
+        <a href="#contacto" class="nav-link text-sm font-medium text-slate-600 dark:text-slate-300">Contacto</a>
+      </div>
+
+      <div class="flex items-center gap-1 sm:gap-1.5">
+        <button id="sound-btn" type="button" class="icon-btn" aria-label="Silenciar sonidos" aria-pressed="false">
+          <svg class="swap-icon icon-sound absolute size-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linejoin="round" d="M4 9h4l5-4v14l-5-4H4z"/><path stroke-linecap="round" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>
+          <svg class="swap-icon icon-muted absolute size-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linejoin="round" d="M4 9h4l5-4v14l-5-4H4z"/><path stroke-linecap="round" d="m17 9.5 5 5m0-5-5 5"/></svg>
+        </button>
+        <div class="relative">
+          <button id="palette-btn" type="button" class="icon-btn" aria-label="Cambiar paleta de colores" aria-haspopup="true" aria-expanded="false" aria-controls="palette-menu">
+            <svg class="size-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M18.4 2.6a2 2 0 0 1 2.9 2.9l-7.9 7.9-3-3z"/><path stroke-linecap="round" stroke-linejoin="round" d="M10.4 10.4 8.5 12.3a3.5 3.5 0 0 0-3.4 3.4c0 1.8-.9 3.3-2.6 4.1 3.5 1.2 7.3.4 9.1-1.6a3.4 3.4 0 0 0 .1-4.7"/></svg>
+          </button>
+          <div id="palette-menu" class="panel led-glow absolute top-12 right-0 z-50 w-60 !bg-white p-2 dark:!bg-ink-900" aria-label="Paletas de color">
+            <p class="px-3 pt-2 pb-1 font-mono text-[0.68rem] font-semibold tracking-[0.2em] text-slate-500 uppercase dark:text-slate-400">Paleta de color</p>
+            <button type="button" aria-pressed="true" data-palette-option="a" class="palette-option flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left text-sm font-medium text-ink-900 transition hover:bg-brand-500/10 dark:text-white">
+              <span class="flex shrink-0"><span class="size-5 rounded-full ring-2 ring-white dark:ring-ink-900" style="background:#6366f1;box-shadow:0 0 10px #6366f1"></span><span class="-ml-2 size-5 rounded-full ring-2 ring-white dark:ring-ink-900" style="background:#22d3ee;box-shadow:0 0 10px #22d3ee"></span></span>
+              Índigo y cian
+              <svg class="palette-check ml-auto size-4 text-brand-500" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4.5 4.5L19 7"/></svg>
+            </button>
+            <button type="button" aria-pressed="false" data-palette-option="b" class="palette-option flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left text-sm font-medium text-ink-900 transition hover:bg-brand-500/10 dark:text-white">
+              <span class="flex shrink-0"><span class="size-5 rounded-full ring-2 ring-white dark:ring-ink-900" style="background:#a855f7;box-shadow:0 0 10px #a855f7"></span><span class="-ml-2 size-5 rounded-full ring-2 ring-white dark:ring-ink-900" style="background:#22d3ee;box-shadow:0 0 10px #22d3ee"></span></span>
+              Violeta y cian
+              <svg class="palette-check ml-auto size-4 text-brand-500" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4.5 4.5L19 7"/></svg>
+            </button>
+            <button type="button" aria-pressed="false" data-palette-option="c" class="palette-option flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left text-sm font-medium text-ink-900 transition hover:bg-brand-500/10 dark:text-white">
+              <span class="flex shrink-0"><span class="size-5 rounded-full ring-2 ring-white dark:ring-ink-900" style="background:#10b981;box-shadow:0 0 10px #10b981"></span><span class="-ml-2 size-5 rounded-full ring-2 ring-white dark:ring-ink-900" style="background:#4ade80;box-shadow:0 0 10px #4ade80"></span></span>
+              Esmeralda
+              <svg class="palette-check ml-auto size-4 text-brand-500" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4.5 4.5L19 7"/></svg>
+            </button>
+            <button type="button" aria-pressed="false" data-palette-option="d" class="palette-option flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left text-sm font-medium text-ink-900 transition hover:bg-brand-500/10 dark:text-white">
+              <span class="flex shrink-0"><span class="size-5 rounded-full ring-2 ring-white dark:ring-ink-900" style="background:#3b82f6;box-shadow:0 0 10px #3b82f6"></span><span class="-ml-2 size-5 rounded-full ring-2 ring-white dark:ring-ink-900" style="background:#fbbf24;box-shadow:0 0 10px #fbbf24"></span></span>
+              Azul y ámbar
+              <svg class="palette-check ml-auto size-4 text-brand-500" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4.5 4.5L19 7"/></svg>
+            </button>
+          </div>
+        </div>
+        <button id="theme-btn" type="button" class="icon-btn" aria-label="Cambiar a modo claro">
+          <svg class="swap-icon icon-sun absolute size-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path stroke-linecap="round" d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="swap-icon icon-moon absolute size-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg>
+        </button>
+        <a href="#contacto" class="btn-led ml-1 hidden !px-4 !py-2.5 !text-sm sm:inline-flex">Hablemos</a>
+        <button id="menu-btn" type="button" class="icon-btn xl:hidden" aria-controls="menu-movil" aria-expanded="false" aria-label="Abrir menú">
+          <span class="menu-icon flex w-5 flex-col gap-1">
+            <span class="block h-0.5 w-5 rounded-full bg-current"></span>
+            <span class="block h-0.5 w-5 rounded-full bg-current"></span>
+            <span class="block h-0.5 w-5 rounded-full bg-current"></span>
+          </span>
+        </button>
+      </div>
+    </nav>
+
+    <div id="menu-movil" class="xl:hidden" inert>
+      <div class="min-h-0 overflow-hidden">
+        <div class="container-x flex flex-col gap-1 pt-2 pb-5">
+          <a href="#inicio" class="rounded-lg px-3 py-3 font-medium text-slate-700 hover:bg-brand-500/10 hover:text-brand-600 dark:text-slate-200 dark:hover:text-brand-300">Inicio</a>
+          <a href="#sobre-mi" class="rounded-lg px-3 py-3 font-medium text-slate-700 hover:bg-brand-500/10 hover:text-brand-600 dark:text-slate-200 dark:hover:text-brand-300">Sobre mí</a>
+          <a href="#lo-que-hago" class="rounded-lg px-3 py-3 font-medium text-slate-700 hover:bg-brand-500/10 hover:text-brand-600 dark:text-slate-200 dark:hover:text-brand-300">Lo que hago</a>
+          <a href="#tecnologias" class="rounded-lg px-3 py-3 font-medium text-slate-700 hover:bg-brand-500/10 hover:text-brand-600 dark:text-slate-200 dark:hover:text-brand-300">Mis tecnologías</a>
+          <a href="#proyectos" class="rounded-lg px-3 py-3 font-medium text-slate-700 hover:bg-brand-500/10 hover:text-brand-600 dark:text-slate-200 dark:hover:text-brand-300">Proyectos</a>
+          <a href="#cv" class="rounded-lg px-3 py-3 font-medium text-slate-700 hover:bg-brand-500/10 hover:text-brand-600 dark:text-slate-200 dark:hover:text-brand-300">CV</a>
+          <a href="#contacto" class="rounded-lg px-3 py-3 font-medium text-slate-700 hover:bg-brand-500/10 hover:text-brand-600 dark:text-slate-200 dark:hover:text-brand-300">Contacto</a>
+          <a href="#contacto" class="btn-led mt-2">Hablemos de tu proyecto</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="absolute inset-x-0 bottom-0 h-0.5" aria-hidden="true">
+      <div id="scroll-progress" class="h-full origin-left scale-x-0 bg-gradient-to-r from-brand-400 to-accent-400 shadow-[0_0_10px_rgb(var(--g1)/0.8)]"></div>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <section id="inicio" class="relative overflow-x-clip pt-28 pb-16 sm:pt-32 lg:flex lg:min-h-[100svh] lg:items-center lg:pt-24 lg:pb-20">
+      <div class="container-x grid items-center gap-10 lg:grid-cols-2 lg:gap-12">
+        <div class="order-1 text-center lg:text-left">
+          <p class="inline-flex items-center gap-2.5 rounded-full border border-accent-500/30 bg-white/70 px-3.5 py-1.5 font-mono text-xs font-medium text-slate-600 dark:bg-white/5 dark:text-slate-300">
+            <span class="led-dot size-2 rounded-full bg-accent-400 text-accent-400"></span>
+            Disponible<span class="hidden sm:inline"> para nuevos proyectos</span> · Tlaxcala, México
+          </p>
+
+          <h1 class="mt-6 font-extrabold tracking-tight">
+            <span class="neon-blue block font-display text-2xl leading-tight sm:text-3xl lg:text-[2.1rem]">Alan Polo Meneses</span>
+            <span class="mt-2 block text-[2.9rem] leading-[1.02] sm:text-7xl lg:text-[3.6rem] xl:text-[3.9rem]">Desarrollador Web <span class="text-led-gradient">Full Stack</span></span>
+          </h1>
+
+          <p class="neon-green neon-flicker mt-6 font-display text-2xl font-extrabold tracking-tight sm:text-3xl">Si es difícil, es para mí.</p>
+
+          <p class="mx-auto mt-6 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg lg:mx-0 dark:text-slate-300">
+            Desarrollo tiendas en línea y sistemas web a la medida, pensados para crecer contigo. Tu negocio se ve profesional en internet, tus clientes compran o te contactan desde cualquier dispositivo y tú administras todo desde tu propio panel, sin depender de un programador.
+          </p>
+
+          <div class="mt-9 flex flex-col justify-center gap-3 sm:flex-row lg:justify-start">
+            <a href="#contacto" class="btn-led">
+              Hablemos de tu proyecto
+              <svg class="size-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m0 0-6-6m6 6-6 6"/></svg>
+            </a>
+            <a href="#proyectos" class="btn-outline">Ver proyectos</a>
+          </div>
+        </div>
+        <div class="order-2 mx-auto w-full max-w-[18rem] sm:max-w-[30rem] lg:max-w-none">
+          <div id="orbit" class="relative -ml-[6%] aspect-square w-[112%] sm:-ml-[10%] sm:w-[120%]">
+            <svg class="absolute inset-0 size-full" viewBox="0 0 100 100" aria-hidden="true">
+              <defs><linearGradient id="orbit-grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" style="stop-color: var(--color-brand-400)"/><stop offset="1" style="stop-color: var(--color-accent-400)"/></linearGradient></defs>
+              <ellipse cx="50" cy="46" rx="48" ry="17" fill="none" stroke="url(#orbit-grad)" stroke-width="0.35" stroke-opacity="0.55"/>
+              <ellipse cx="50" cy="46" rx="48" ry="17" fill="none" stroke="url(#orbit-grad)" stroke-width="0.35" stroke-opacity="0.55" transform="rotate(60 50 46)"/>
+              <ellipse cx="50" cy="46" rx="48" ry="17" fill="none" stroke="url(#orbit-grad)" stroke-width="0.35" stroke-opacity="0.55" transform="rotate(120 50 46)"/>
+            </svg>
+            <div class="holo-beam absolute top-[18%] left-1/2 z-[2] h-[64%] w-[66%] -translate-x-1/2" aria-hidden="true"></div>
+            <div class="holo-base absolute top-[79%] left-1/2 z-[3] h-[6%] w-[42%] -translate-x-1/2" aria-hidden="true"><span></span></div>
+            <div class="absolute top-[46%] left-1/2 z-10 w-[50%] -translate-x-1/2 -translate-y-1/2">
+              <div class="float-y led led-always led-spin led-glow rounded-[1.75rem] bg-white p-1.5 sm:p-2 dark:bg-ink-900">
+                <picture>
+                  <source type="image/webp" srcset="/assets/img/alan-polo-480.webp 480w, /assets/img/alan-polo-800.webp 800w" sizes="(min-width: 1024px) 340px, 260px">
+                  <img src="/assets/img/alan-polo-800.jpg" width="800" height="1000" alt="Alan Polo Meneses, desarrollador web full stack" class="aspect-[4/5] w-full rounded-[1.35rem] object-cover" fetchpriority="high">
+                </picture>
+              </div>
+            </div>
+            <span class="orbit-item absolute top-0 left-0 grid size-9 place-items-center rounded-full border border-brand-400/40 bg-white/95 shadow-[0_0_18px_-4px_rgb(var(--g1)/0.75)] sm:size-11 dark:bg-ink-900/95" data-ring="0" data-index="0" data-total="5" aria-hidden="true"><img src="/assets/icons/java.svg" alt="" width="24" height="24" class="size-5 sm:size-6"></span>
+            <span class="orbit-item absolute top-0 left-0 grid size-9 place-items-center rounded-full border border-brand-400/40 bg-white/95 shadow-[0_0_18px_-4px_rgb(var(--g1)/0.75)] sm:size-11 dark:bg-ink-900/95" data-ring="0" data-index="1" data-total="5" aria-hidden="true"><img src="/assets/icons/spring.svg" alt="" width="24" height="24" class="size-5 sm:size-6"></span>
+            <span class="orbit-item absolute top-0 left-0 grid size-9 place-items-center rounded-full border border-brand-400/40 bg-white/95 shadow-[0_0_18px_-4px_rgb(var(--g1)/0.75)] sm:size-11 dark:bg-ink-900/95" data-ring="0" data-index="2" data-total="5" aria-hidden="true"><img src="/assets/icons/postgresql.svg" alt="" width="24" height="24" class="size-5 sm:size-6"></span>
+            <span class="orbit-item absolute top-0 left-0 grid size-9 place-items-center rounded-full border border-brand-400/40 bg-white/95 shadow-[0_0_18px_-4px_rgb(var(--g1)/0.75)] sm:size-11 dark:bg-ink-900/95" data-ring="0" data-index="3" data-total="5" aria-hidden="true"><img src="/assets/icons/docker.svg" alt="" width="24" height="24" class="size-5 sm:size-6"></span>
+            <span class="orbit-item absolute top-0 left-0 grid size-9 place-items-center rounded-full border border-brand-400/40 bg-white/95 shadow-[0_0_18px_-4px_rgb(var(--g1)/0.75)] sm:size-11 dark:bg-ink-900/95" data-ring="0" data-index="4" data-total="5" aria-hidden="true"><img src="/assets/icons/spring-security.svg" alt="" width="24" height="24" class="size-5 sm:size-6"></span>
+            <span class="orbit-item absolute top-0 left-0 grid size-9 place-items-center rounded-full border border-brand-400/40 bg-white/95 shadow-[0_0_18px_-4px_rgb(var(--g1)/0.75)] sm:size-11 dark:bg-ink-900/95" data-ring="1" data-index="0" data-total="4" aria-hidden="true"><img src="/assets/icons/mysql.svg" alt="" width="24" height="24" class="size-5 sm:size-6"></span>
+            <span class="orbit-item absolute top-0 left-0 grid size-9 place-items-center rounded-full border border-brand-400/40 bg-white/95 shadow-[0_0_18px_-4px_rgb(var(--g1)/0.75)] sm:size-11 dark:bg-ink-900/95" data-ring="1" data-index="1" data-total="4" aria-hidden="true"><img src="/assets/icons/s3.svg" alt="" width="24" height="24" class="size-5 sm:size-6"></span>
+            <span class="orbit-item absolute top-0 left-0 grid size-9 place-items-center rounded-full border border-brand-400/40 bg-white/95 shadow-[0_0_18px_-4px_rgb(var(--g1)/0.75)] sm:size-11 dark:bg-ink-900/95" data-ring="1" data-index="2" data-total="4" aria-hidden="true"><img src="/assets/icons/tailwindcss.svg" alt="" width="24" height="24" class="size-5 sm:size-6"></span>
+            <span class="orbit-item absolute top-0 left-0 grid size-9 place-items-center rounded-full border border-brand-400/40 bg-white/95 shadow-[0_0_18px_-4px_rgb(var(--g1)/0.75)] sm:size-11 dark:bg-ink-900/95" data-ring="1" data-index="3" data-total="4" aria-hidden="true"><img src="/assets/icons/javascript.svg" alt="" width="24" height="24" class="size-5 sm:size-6"></span>
+            <span class="orbit-item absolute top-0 left-0 grid size-9 place-items-center rounded-full border border-brand-400/40 bg-white/95 shadow-[0_0_18px_-4px_rgb(var(--g1)/0.75)] sm:size-11 dark:bg-ink-900/95" data-ring="2" data-index="0" data-total="4" aria-hidden="true"><img src="/assets/icons/html5.svg" alt="" width="24" height="24" class="size-5 sm:size-6"></span>
+            <span class="orbit-item absolute top-0 left-0 grid size-9 place-items-center rounded-full border border-brand-400/40 bg-white/95 shadow-[0_0_18px_-4px_rgb(var(--g1)/0.75)] sm:size-11 dark:bg-ink-900/95" data-ring="2" data-index="1" data-total="4" aria-hidden="true"><img src="/assets/icons/css3.svg" alt="" width="24" height="24" class="size-5 sm:size-6"></span>
+            <span class="orbit-item absolute top-0 left-0 grid size-9 place-items-center rounded-full border border-brand-400/40 bg-white/95 shadow-[0_0_18px_-4px_rgb(var(--g1)/0.75)] sm:size-11 dark:bg-ink-900/95" data-ring="2" data-index="2" data-total="4" aria-hidden="true"><img src="/assets/icons/junit.svg" alt="" width="24" height="24" class="size-5 sm:size-6"></span>
+            <span class="orbit-item absolute top-0 left-0 grid size-9 place-items-center rounded-full border border-brand-400/40 bg-white/95 shadow-[0_0_18px_-4px_rgb(var(--g1)/0.75)] sm:size-11 dark:bg-ink-900/95" data-ring="2" data-index="3" data-total="4" aria-hidden="true"><img src="/assets/icons/claude.svg" alt="" width="24" height="24" class="size-5 sm:size-6"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="relative border-y border-slate-200/70 bg-white/55 py-20 sm:py-28 dark:border-white/5 dark:bg-ink-900/35">
+      <div class="container-x">
+        <div class="mx-auto max-w-3xl text-center">
+          <h2 class="section-title">Sobre mí</h2>
+          <p class="neon-green mt-4 font-display text-2xl font-extrabold tracking-tight sm:text-4xl">Programar es mi oficio. La calidad, mi firma.</p>
+          <div class="led-line mx-auto mt-6 w-40"></div>
+        </div>
+        <div class="mt-14 grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
+          <div >
+            <p class="text-lg leading-relaxed text-slate-600 dark:text-slate-300">Lo que más disfruto de programar es ese momento en el que un problema que parecía imposible por fin queda resuelto. Por eso busco los retos de verdad: que un sistema sea seguro, que maneje bien los datos, que responda rápido y que, además, se vea y se sienta impecable.</p>
+            <h3 class="sub-title neon-blue mt-12">Mi formación</h3>
+            <div class="led-line mt-3 w-24"></div>
+            <ol class="mt-5 space-y-4">
+              <li class="panel flex flex-col items-start gap-4 p-5 sm:flex-row">
+                <span class="flex h-16 w-24 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-white shadow-[0_0_16px_-6px_rgb(var(--g1)/0.8)] ring-1 ring-slate-200 dark:ring-white/10"><img src="/assets/img/logos/tecnm.webp" alt="Logo del TecNM" width="160" height="160" class="h-12 w-12 object-contain"></span>
+                <div>
+                  <p class="font-display text-xl font-bold text-ink-900 dark:text-white">Tecnológico Nacional de México</p>
+                  <p class="font-mono text-[0.7rem] font-semibold tracking-wider text-brand-600 uppercase dark:text-brand-300">Ingeniería en TIC · Último año</p>
+                  <p class="mt-2 text-base leading-relaxed text-slate-600 dark:text-slate-400">Curso el último año de Ingeniería en Tecnologías de la Información y Comunicaciones en el TecNM, la institución de educación superior más grande de México y América Latina.</p>
+                </div>
+              </li>
+              <li class="panel flex flex-col items-start gap-4 p-5 sm:flex-row">
+                <span class="flex h-16 w-24 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-black p-1.5 shadow-[0_0_16px_-6px_rgb(var(--g2)/0.8)] ring-1 ring-slate-200 dark:ring-white/10"><img src="/assets/img/logos/todocode.webp" alt="Logo de TodoCode Academy" width="300" height="96" class="h-auto w-full object-contain"></span>
+                <div>
+                  <p class="font-display text-xl font-bold text-ink-900 dark:text-white"><a href="https://todocodeacademy.com" target="_blank" rel="noopener" class="underline decoration-accent-400/50 underline-offset-4 hover:text-accent-600 dark:hover:text-accent-300">TodoCode Academy</a></p>
+                  <p class="font-mono text-[0.7rem] font-semibold tracking-wider text-accent-600 uppercase dark:text-accent-300">Cursos con certificado · Desde 2023</p>
+                  <p class="mt-2 text-base leading-relaxed text-slate-600 dark:text-slate-400">Formación práctica con certificado en Java, Spring Boot, Spring Security, Spring Cloud, Spring AI, testing y calidad de software, entre otros, que complementa mi carrera.</p>
+                </div>
+              </li>
+              <li class="panel flex flex-col items-start gap-4 p-5 sm:flex-row">
+                <span class="grid h-16 w-24 shrink-0 place-items-center rounded-xl border border-brand-400/40 bg-brand-500/10 text-brand-600 shadow-[0_0_16px_-6px_rgb(var(--g1)/0.8)] dark:text-brand-300"><svg class="size-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path stroke-linecap="round" stroke-linejoin="round" d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></span>
+                <div>
+                  <p class="font-display text-xl font-bold text-ink-900 dark:text-white">Proyectos en producción</p>
+                  <p class="font-mono text-[0.7rem] font-semibold tracking-wider text-brand-600 uppercase dark:text-brand-300">Desarrollo web freelance</p>
+                  <p class="mt-2 text-base leading-relaxed text-slate-600 dark:text-slate-400">Sistemas a la medida funcionando para negocios reales, con usuarios que dependen de ellos todos los días.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+          <div class="self-center">
+            <div class="led led-always panel p-6 sm:p-8">
+              <h3 class="sub-title neon-green">Así trabajo</h3>
+              <div class="led-line mt-3 w-24"></div>
+              <ul class="mt-6 space-y-5">
+                <li class="flex gap-4">
+                <span class="grid size-9 shrink-0 place-items-center rounded-lg border border-brand-400/40 font-mono text-sm font-bold text-brand-600 shadow-[0_0_14px_-4px_currentColor] dark:text-brand-300">01</span>
+                <div><p class="text-lg font-semibold text-ink-900 dark:text-white">Comunicación directa</p><p class="mt-1 text-base leading-relaxed text-slate-600 dark:text-slate-400">Hablas conmigo, no con intermediarios. Siempre sabes en qué va tu proyecto.</p></div>
+              </li>
+              <li class="flex gap-4">
+                <span class="grid size-9 shrink-0 place-items-center rounded-lg border border-accent-400/40 font-mono text-sm font-bold text-accent-600 shadow-[0_0_14px_-4px_currentColor] dark:text-accent-300">02</span>
+                <div><p class="text-lg font-semibold text-ink-900 dark:text-white">Entregas por etapas</p><p class="mt-1 text-base leading-relaxed text-slate-600 dark:text-slate-400">Ves avances reales desde la primera semana y opinas antes de seguir.</p></div>
+              </li>
+              <li class="flex gap-4">
+                <span class="grid size-9 shrink-0 place-items-center rounded-lg border border-brand-400/40 font-mono text-sm font-bold text-brand-600 shadow-[0_0_14px_-4px_currentColor] dark:text-brand-300">03</span>
+                <div><p class="text-lg font-semibold text-ink-900 dark:text-white">Seguridad desde el diseño</p><p class="mt-1 text-base leading-relaxed text-slate-600 dark:text-slate-400">Accesos protegidos, contraseñas cifradas y servidores protegidos.</p></div>
+              </li>
+              <li class="flex gap-4">
+                <span class="grid size-9 shrink-0 place-items-center rounded-lg border border-accent-400/40 font-mono text-sm font-bold text-accent-600 shadow-[0_0_14px_-4px_currentColor] dark:text-accent-300">04</span>
+                <div><p class="text-lg font-semibold text-ink-900 dark:text-white">Calidad comprobada</p><p class="mt-1 text-base leading-relaxed text-slate-600 dark:text-slate-400">Pruebo cada parte del sistema por separado y también funcionando en conjunto, para que una función nueva no afecte a las que ya trabajan.</p></div>
+              </li>
+              <li class="flex gap-4">
+                <span class="grid size-9 shrink-0 place-items-center rounded-lg border border-brand-400/40 font-mono text-sm font-bold text-brand-600 shadow-[0_0_14px_-4px_currentColor] dark:text-brand-300">05</span>
+                <div><p class="text-lg font-semibold text-ink-900 dark:text-white">Soporte después de entregar</p><p class="mt-1 text-base leading-relaxed text-slate-600 dark:text-slate-400">No desaparezco: sigo contigo para mantener y mejorar tu sistema.</p></div>
+              </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="lo-que-hago" class="relative py-20 sm:py-28">
+      <div class="container-x">
+        <div class="mx-auto max-w-3xl text-center">
+          <h2 class="section-title">Lo que hago</h2>
+          <p class="neon-blue mt-4 font-display text-2xl font-extrabold tracking-tight sm:text-4xl">De la interfaz al servidor</p>
+          <div class="led-line mx-auto mt-6 w-40"></div>
+        </div>
+        <div class="mx-auto mt-10 max-w-3xl space-y-5 text-center text-lg leading-relaxed text-slate-600 sm:text-xl dark:text-slate-300">
+          <p>Diseño y construyo aplicaciones web completas, de principio a fin. En el frente, interfaces modernas, rápidas y atractivas con <strong class="font-semibold text-ink-900 dark:text-white">Tailwind CSS y JavaScript</strong>. Detrás, un backend sólido con <strong class="font-semibold text-ink-900 dark:text-white">Java y Spring Boot</strong>, la tecnología con la que operan bancos y grandes empresas. Las dos mitades, con el mismo nivel de exigencia.</p>
+          <p>Cada línea que entrego la reviso, la pruebo y la entiendo. Mis proyectos ya están en producción, usados por negocios reales todos los días, y sigo aprendiendo constantemente para llevar cada uno más lejos. Así entrego la calidad y la solidez que tu negocio merece.</p>
+        </div>
+
+        <div class="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <article >
+            <div class="service-card panel group h-full p-6" style="--i:0">
+              <span class="service-icon grid size-12 place-items-center rounded-xl bg-brand-500/10 text-brand-600 transition duration-300 dark:text-brand-300">
+                <svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path stroke-linecap="round" d="M3 8h18M8 21h8M12 18v3"/></svg>
+              </span>
+              <h3 class="mt-5 text-lg font-bold">Sistemas a la medida</h3>
+              <p class="mt-2 leading-relaxed text-slate-600 dark:text-slate-400">Inventarios, citas, pedidos o lo que tu negocio necesite. Software hecho para tu forma de trabajar, no al revés.</p>
+            </div>
+          </article>
+          <article >
+            <div class="service-card panel group h-full p-6" style="--i:1">
+              <span class="service-icon grid size-12 place-items-center rounded-xl bg-accent-500/10 text-accent-600 transition duration-300 dark:text-accent-300">
+                <svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 7h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 7Z"/><path stroke-linecap="round" d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>
+              </span>
+              <h3 class="mt-5 text-lg font-bold">Tiendas y catálogos en línea</h3>
+              <p class="mt-2 leading-relaxed text-slate-600 dark:text-slate-400">Tus productos con categorías, búsqueda y filtros, y los pedidos o apartados directo a tu WhatsApp.</p>
+            </div>
+          </article>
+          <article >
+            <div class="service-card panel group h-full p-6" style="--i:2">
+              <span class="service-icon grid size-12 place-items-center rounded-xl bg-brand-500/10 text-brand-600 transition duration-300 dark:text-brand-300">
+                <svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+              </span>
+              <h3 class="mt-5 text-lg font-bold">Panel de administración</h3>
+              <p class="mt-2 leading-relaxed text-slate-600 dark:text-slate-400">Controla tu tienda o tu sistema desde un solo lugar y revisa qué pasa en él: quién hizo cada cambio, cuándo y qué se modificó.</p>
+            </div>
+          </article>
+          <article >
+            <div class="service-card panel group h-full p-6" style="--i:3">
+              <span class="service-icon grid size-12 place-items-center rounded-xl bg-accent-500/10 text-accent-600 transition duration-300 dark:text-accent-300">
+                <svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m8 9-4 3 4 3m8-6 4 3-4 3m-2-9-4 12"/></svg>
+              </span>
+              <h3 class="mt-5 text-lg font-bold">APIs y backend sólido</h3>
+              <p class="mt-2 leading-relaxed text-slate-600 dark:text-slate-400">Lógica de negocio, bases de datos e integraciones construidas con Java y Spring Boot, pensadas para crecer.</p>
+            </div>
+          </article>
+          <article >
+            <div class="service-card panel group h-full p-6" style="--i:4">
+              <span class="service-icon grid size-12 place-items-center rounded-xl bg-brand-500/10 text-brand-600 transition duration-300 dark:text-brand-300">
+                <svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path stroke-linecap="round" d="M7 7h.01M7 17h.01"/></svg>
+              </span>
+              <h3 class="mt-5 text-lg font-bold">Servidores, seguridad y soporte</h3>
+              <p class="mt-2 leading-relaxed text-slate-600 dark:text-slate-400">Tu sistema en un servidor propio con HTTPS, firewall y protección contra ataques. Yo me encargo de que siga funcionando.</p>
+            </div>
+          </article>
+          <article >
+            <div class="service-card panel group h-full p-6" style="--i:5">
+              <span class="service-icon grid size-12 place-items-center rounded-xl bg-accent-500/10 text-accent-600 transition duration-300 dark:text-accent-300">
+                <svg class="size-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v3m0 12v3m9-9h-3M6 12H3m15.4-6.4-2.1 2.1M7.7 16.3l-2.1 2.1m12.8 0-2.1-2.1M7.7 7.7 5.6 5.6"/><circle cx="12" cy="12" r="3"/></svg>
+              </span>
+              <h3 class="mt-5 text-lg font-bold">Inteligencia artificial</h3>
+              <p class="mt-2 leading-relaxed text-slate-600 dark:text-slate-400">Asistentes que responden dudas de tus clientes o te ayudan a redactar contenido, integrados con Spring AI.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tecnologias" class="relative py-20 sm:py-28">
+      <div class="container-x">
+        <div class="mx-auto max-w-3xl text-center">
+          <h2 class="section-title">Mis tecnologías</h2>
+          <p class="neon-blue mt-4 font-display text-2xl font-extrabold tracking-tight sm:text-4xl">Las herramientas con las que trabajo</p>
+          <div class="led-line mx-auto mt-6 w-40"></div>
+          <p class="mt-6 text-lg text-slate-600 dark:text-slate-400">Toca cualquiera para saber qué hace y cómo la uso en tu proyecto.</p>
+        </div>
+        <div class="mt-16 space-y-14">
+          <div >
+            <div class="flex items-center gap-4">
+              <span class="grid size-11 shrink-0 place-items-center rounded-xl border border-brand-400/40 bg-brand-500/10 text-brand-600 shadow-[0_0_16px_-4px_currentColor] dark:text-brand-300">
+                <svg class="size-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m8 9-4 3 4 3m8-6 4 3-4 3m-2-9-4 12"/></svg>
+              </span>
+              <div>
+                <h3 class="text-2xl font-extrabold">Backend</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-400">El motor de tu sistema: lógica, datos y rendimiento.</p>
+              </div>
+              <div class="led-line ml-2 hidden flex-1 opacity-60 sm:block"></div>
+            </div>
+            <ul class="mt-6 grid grid-cols-3 gap-3 sm:grid-cols-4 sm:gap-4 lg:grid-cols-7">
+              <li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="Java" data-tech-icon="/assets/icons/java.svg" data-tech-cat="Lenguaje backend" data-tech-what="Un lenguaje de programación robusto y muy estable, usado por bancos, aseguradoras y grandes empresas en todo el mundo." data-tech-use="Es la base de mis backends. La lógica de tu negocio corre sobre Java, así que tu sistema es estable y fácil de mantener a largo plazo.">
+                  <span class="relative"><img src="/assets/icons/java.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">Java</span>
+                </button>
+              </li><li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="Spring Boot" data-tech-icon="/assets/icons/spring.svg" data-tech-cat="Framework backend" data-tech-what="El framework más popular para construir aplicaciones con Java. Da estructura, velocidad y buenas prácticas desde el primer día." data-tech-use="Con él construyo el motor de tu sistema: catálogo, pedidos, usuarios, reportes y el panel de administración.">
+                  <span class="relative"><img src="/assets/icons/spring.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">Spring Boot</span>
+                </button>
+              </li><li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="Spring Security" data-tech-icon="/assets/icons/spring-security.svg" data-tech-cat="Seguridad en la aplicación" data-tech-what="El estándar para proteger aplicaciones Spring: inicio de sesión, roles de usuario, contraseñas cifradas y defensas contra ataques comunes." data-tech-use="Protege tu panel para que sólo tú y tu equipo puedan entrar, cada quien con los permisos que le corresponden.">
+                  <span class="relative"><img src="/assets/icons/spring-security.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">Spring Security</span>
+                </button>
+              </li><li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="Spring Data JPA" data-tech-icon="/assets/icons/spring.svg" data-tech-cat="Acceso a datos" data-tech-what="La forma estándar en Spring de conectar tu aplicación con la base de datos, sin escribir consultas repetitivas a mano." data-tech-use="Me permite guardar y consultar tu información de forma segura y ordenada, con menos errores y código más limpio.">
+                  <span class="relative"><img src="/assets/icons/spring.svg" alt="" width="40" height="40" class="size-10" loading="lazy"><span class="absolute -top-1.5 -right-3 rounded bg-accent-500 px-1 font-mono text-[0.55rem] font-bold text-white" aria-hidden="true">JPA</span></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">Spring Data JPA</span>
+                </button>
+              </li><li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="PostgreSQL" data-tech-icon="/assets/icons/postgresql.svg" data-tech-cat="Base de datos" data-tech-what="Una de las bases de datos más avanzadas y confiables del mundo, de código abierto." data-tech-use="Ideal para sistemas que crecen: guarda tus productos, clientes y pedidos con integridad y buen rendimiento.">
+                  <span class="relative"><img src="/assets/icons/postgresql.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">PostgreSQL</span>
+                </button>
+              </li><li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="MySQL" data-tech-icon="/assets/icons/mysql.svg" data-tech-cat="Base de datos" data-tech-what="Una de las bases de datos más populares de la web, rápida y altamente probada y utilizada por empresas de todo el mundo." data-tech-use="Una opción sólida y confiable para guardar la información de tu negocio, compatible con casi cualquier servidor.">
+                  <span class="relative"><img src="/assets/icons/mysql.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">MySQL</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+          <div >
+            <div class="flex items-center gap-4">
+              <span class="grid size-11 shrink-0 place-items-center rounded-xl border border-accent-400/40 bg-accent-500/10 text-accent-600 shadow-[0_0_16px_-4px_currentColor] dark:text-accent-300">
+                <svg class="size-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><path stroke-linecap="round" d="M7.5 15h9"/></svg>
+              </span>
+              <div>
+                <h3 class="text-2xl font-extrabold">Pruebas y calidad</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-400">Cada funcionalidad se prueba antes de llegar a tus clientes.</p>
+              </div>
+              <div class="led-line ml-2 hidden flex-1 opacity-60 sm:block"></div>
+            </div>
+            <ul class="mt-6 grid grid-cols-3 gap-3 sm:grid-cols-4 sm:gap-4 lg:grid-cols-7">
+              <li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="JUnit" data-tech-icon="/assets/icons/junit.svg" data-tech-cat="Calidad" data-tech-what="La herramienta de pruebas automáticas más usada en el mundo Java." data-tech-use="Escribo pruebas que revisan que todo funcione cada vez que hago un cambio. Resultado: menos errores cuando tu sistema ya está en uso.">
+                  <span class="relative"><img src="/assets/icons/junit.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">JUnit</span>
+                </button>
+              </li><li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="Mockito" data-tech-icon="/assets/icons/mockito.svg" data-tech-cat="Pruebas unitarias" data-tech-what="El framework de simulación más usado en Java: permite probar cada pieza del sistema de forma aislada, sin depender de bases de datos ni servicios externos." data-tech-use="Junto con JUnit, me permite verificar a fondo la lógica de tu negocio y detectar errores antes de que lleguen a producción.">
+                  <span class="relative"><img src="/assets/icons/mockito.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">Mockito</span>
+                </button>
+              </li><li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="Postman" data-tech-icon="/assets/icons/postman.svg" data-tech-cat="Pruebas de APIs" data-tech-what="La plataforma líder para diseñar, probar y documentar APIs." data-tech-use="Pruebo cada endpoint de tu sistema, cómo responde y cómo maneja los errores, antes de conectarlo con la interfaz o con otros servicios.">
+                  <span class="relative"><img src="/assets/icons/postman.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">Postman</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+          <div >
+            <div class="flex items-center gap-4">
+              <span class="grid size-11 shrink-0 place-items-center rounded-xl border border-accent-400/40 bg-accent-500/10 text-accent-600 shadow-[0_0_16px_-4px_currentColor] dark:text-accent-300">
+                <svg class="size-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path stroke-linecap="round" d="M3 8h18M8 21h8M12 18v3"/></svg>
+              </span>
+              <div>
+                <h3 class="text-2xl font-extrabold">Frontend</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-400">Lo que ven y usan tus clientes.</p>
+              </div>
+              <div class="led-line ml-2 hidden flex-1 opacity-60 sm:block"></div>
+            </div>
+            <ul class="mt-6 grid grid-cols-3 gap-3 sm:grid-cols-4 sm:gap-4 lg:grid-cols-7">
+              <li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="HTML" data-tech-icon="/assets/icons/html5.svg" data-tech-cat="Estructura" data-tech-what="El lenguaje que da estructura a cualquier página web: títulos, textos, imágenes y formularios." data-tech-use="Estructuro tus páginas de forma ordenada y semántica, lo que además ayuda a que Google entienda y posicione mejor tu sitio.">
+                  <span class="relative"><img src="/assets/icons/html5.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">HTML</span>
+                </button>
+              </li><li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="CSS" data-tech-icon="/assets/icons/css3.svg" data-tech-cat="Estilo" data-tech-what="El lenguaje que da estilo a la web: colores, tipografías, tamaños y animaciones." data-tech-use="Hace que tu sitio se vea profesional y se adapte a cualquier pantalla, del celular a la computadora.">
+                  <span class="relative"><img src="/assets/icons/css3.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">CSS</span>
+                </button>
+              </li><li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="JavaScript" data-tech-icon="/assets/icons/javascript.svg" data-tech-cat="Interactividad" data-tech-what="El lenguaje que da vida e interactividad a las páginas web." data-tech-use="Lo uso para carritos, filtros, buscadores, formularios y animaciones como las de este sitio.">
+                  <span class="relative"><img src="/assets/icons/javascript.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">JavaScript</span>
+                </button>
+              </li><li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="Tailwind CSS" data-tech-icon="/assets/icons/tailwindcss.svg" data-tech-cat="Diseño" data-tech-what="Un framework de CSS moderno para crear interfaces a la medida, rápidas y consistentes." data-tech-use="Diseños únicos, modernos y ligeros que cargan rápido. Este portafolio está hecho con Tailwind CSS 4.">
+                  <span class="relative"><img src="/assets/icons/tailwindcss.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">Tailwind CSS</span>
+                </button>
+              </li><li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="Bootstrap" data-tech-icon="/assets/icons/bootstrap.svg" data-tech-cat="Diseño" data-tech-what="Uno de los frameworks de diseño web más usados, con componentes listos y probados." data-tech-use="Lo uso en paneles de administración donde importan el orden, la consistencia y la rapidez de entrega.">
+                  <span class="relative"><img src="/assets/icons/bootstrap.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">Bootstrap</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+          <div >
+            <div class="flex items-center gap-4">
+              <span class="grid size-11 shrink-0 place-items-center rounded-xl border border-brand-400/40 bg-brand-500/10 text-brand-600 shadow-[0_0_16px_-4px_currentColor] dark:text-brand-300">
+                <svg class="size-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path stroke-linecap="round" d="M7 7h.01M7 17h.01"/></svg>
+              </span>
+              <div>
+                <h3 class="text-2xl font-extrabold">DevOps y nube</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-400">Tu sistema en línea, estable y fácil de mantener.</p>
+              </div>
+              <div class="led-line ml-2 hidden flex-1 opacity-60 sm:block"></div>
+            </div>
+            <ul class="mt-6 grid grid-cols-3 gap-3 sm:grid-cols-4 sm:gap-4 lg:grid-cols-7">
+              <li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="Docker" data-tech-icon="/assets/icons/docker.svg" data-tech-cat="Contenedores" data-tech-what="Empaqueta una aplicación con todo lo que necesita para que funcione igual en cualquier servidor." data-tech-use="Tu sistema corre en contenedores: se instala, actualiza y escala de forma predecible, sin sorpresas.">
+                  <span class="relative"><img src="/assets/icons/docker.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">Docker</span>
+                </button>
+              </li><li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="Ubuntu" data-tech-icon="/assets/icons/ubuntu.svg" data-tech-cat="Servidores" data-tech-what="Uno de los sistemas operativos Linux más usados en servidores de todo el mundo." data-tech-use="Es el sistema donde vive tu proyecto en internet. Lo configuro, lo aseguro y lo mantengo actualizado.">
+                  <span class="relative"><img src="/assets/icons/ubuntu.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">Ubuntu</span>
+                </button>
+              </li><li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="Nginx" data-tech-icon="/assets/icons/nginx.svg" data-tech-cat="Servidor web" data-tech-what="Un servidor web muy rápido que recibe a tus visitantes y los dirige a tu aplicación." data-tech-use="Lo configuro con HTTPS (el candado del navegador), compresión y caché para que tu sitio cargue rápido y seguro.">
+                  <span class="relative"><img src="/assets/icons/nginx.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">Nginx</span>
+                </button>
+              </li><li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="AWS S3" data-tech-icon="/assets/icons/s3.svg" data-tech-cat="Almacenamiento en la nube" data-tech-what="El servicio de almacenamiento en la nube de Amazon Web Services, usado por empresas de todo el mundo." data-tech-use="Guardo ahí las fotos y archivos de tu sistema: no se pierden, cargan rápido y no saturan tu servidor.">
+                  <span class="relative"><img src="/assets/icons/s3.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">AWS S3</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+          <div >
+            <div class="flex items-center gap-4">
+              <span class="grid size-11 shrink-0 place-items-center rounded-xl border border-accent-400/40 bg-accent-500/10 text-accent-600 shadow-[0_0_16px_-4px_currentColor] dark:text-accent-300">
+                <svg class="size-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path stroke-linecap="round" stroke-linejoin="round" d="m9 12 2 2 4-4"/></svg>
+              </span>
+              <div>
+                <h3 class="text-2xl font-extrabold">Seguridad</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-400">Protejo tu sistema por dentro y lo pongo a prueba por fuera.</p>
+              </div>
+              <div class="led-line ml-2 hidden flex-1 opacity-60 sm:block"></div>
+            </div>
+            <ul class="mt-6 grid grid-cols-3 gap-3 sm:grid-cols-4 sm:gap-4 lg:grid-cols-7">
+              <li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="UFW" data-tech-icon="/assets/icons/ufw.svg" data-tech-cat="Firewall" data-tech-what="Firewall de Linux que controla con precisión qué conexiones entran y salen del servidor: la primera línea de defensa." data-tech-use="Dejo abierto sólo lo indispensable y bloqueo todo lo demás, para que tu servidor tenga la menor superficie de ataque posible.">
+                  <span class="relative"><img src="/assets/icons/ufw.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">UFW</span>
+                </button>
+              </li><li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="Fail2ban" data-tech-icon="/assets/icons/fail2ban.svg" data-tech-cat="Protección contra intrusos" data-tech-what="Una herramienta que detecta intentos de ataque, como contraseñas probadas a la fuerza, y bloquea al atacante." data-tech-use="Vigila tu servidor día y noche y bloquea automáticamente las direcciones sospechosas.">
+                  <span class="relative"><img src="/assets/icons/fail2ban.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">Fail2ban</span>
+                </button>
+              </li><li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="Kali Linux" data-tech-icon="/assets/icons/kalilinux.svg" data-tech-cat="Pruebas de seguridad" data-tech-what="Un sistema Linux especializado en seguridad, con las herramientas que usan los profesionales para encontrar vulnerabilidades." data-tech-use="Lo uso para atacar mis propios sistemas de forma controlada y encontrar puntos débiles antes que alguien más.">
+                  <span class="relative"><img src="/assets/icons/kalilinux.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">Kali Linux</span>
+                </button>
+              </li><li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="Nmap" data-tech-icon="/assets/icons/nmap.svg" data-tech-cat="Análisis de red" data-tech-what="Una herramienta que revisa qué puertos y servicios tiene abiertos un servidor." data-tech-use="Reviso que tu servidor no tenga puertas abiertas por error que un atacante pudiera aprovechar.">
+                  <span class="relative"><img src="/assets/icons/nmap.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">Nmap</span>
+                </button>
+              </li><li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="OWASP ZAP" data-tech-icon="/assets/icons/zap.svg" data-tech-cat="Análisis web" data-tech-what="Un escáner de seguridad para aplicaciones web, impulsado por la comunidad OWASP." data-tech-use="Analizo tu aplicación en busca de fallas comunes, como inyecciones o configuraciones inseguras, antes de publicarla.">
+                  <span class="relative"><img src="/assets/icons/zap.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">OWASP ZAP</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+          <div >
+            <div class="flex items-center gap-4">
+              <span class="grid size-11 shrink-0 place-items-center rounded-xl border border-brand-400/40 bg-brand-500/10 text-brand-600 shadow-[0_0_16px_-4px_currentColor] dark:text-brand-300">
+                <svg class="size-5" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v3m0 12v3m9-9h-3M6 12H3m15.4-6.4-2.1 2.1M7.7 16.3l-2.1 2.1m12.8 0-2.1-2.1M7.7 7.7 5.6 5.6"/><circle cx="12" cy="12" r="3"/></svg>
+              </span>
+              <div>
+                <h3 class="text-2xl font-extrabold">Inteligencia artificial</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-400">IA dentro de tu sistema y en mi forma de trabajar.</p>
+              </div>
+              <div class="led-line ml-2 hidden flex-1 opacity-60 sm:block"></div>
+            </div>
+            <ul class="mt-6 grid grid-cols-3 gap-3 sm:grid-cols-4 sm:gap-4 lg:grid-cols-7">
+              <li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="Spring AI" data-tech-icon="/assets/icons/spring.svg" data-tech-cat="Inteligencia artificial" data-tech-what="Un proyecto de Spring para conectar aplicaciones Java con modelos de inteligencia artificial." data-tech-use="Me permite agregar asistentes inteligentes a tu sistema: responder preguntas de clientes, recomendar productos o generar textos.">
+                  <span class="relative"><img src="/assets/icons/spring.svg" alt="" width="40" height="40" class="size-10" loading="lazy"><span class="absolute -top-1.5 -right-3 rounded bg-accent-500 px-1 font-mono text-[0.55rem] font-bold text-white" aria-hidden="true">AI</span></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">Spring AI</span>
+                </button>
+              </li><li>
+                <button type="button" class="tech-tile led led-hover panel flex w-full flex-col items-center gap-3 px-2 py-5" data-tech-name="Claude" data-tech-icon="/assets/icons/claude.svg" data-tech-cat="Asistente de IA" data-tech-what="Un asistente de inteligencia artificial creado por Anthropic." data-tech-use="Lo uso como copiloto para investigar y avanzar más rápido. Cada línea que entrego la reviso y la entiendo yo.">
+                  <span class="relative"><img src="/assets/icons/claude.svg" alt="" width="40" height="40" class="size-10" loading="lazy"></span>
+                  <span class="text-center text-xs font-semibold text-ink-900 sm:text-sm dark:text-white">Claude</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <dialog id="tech-modal" aria-labelledby="tech-modal-name">
+      <div class="led led-always led-glow panel relative !bg-white p-6 sm:p-8 dark:!bg-ink-900">
+        <button type="button" class="icon-btn absolute top-3 right-3" data-close aria-label="Cerrar">
+          <svg class="size-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+        <div class="flex items-center gap-4">
+          <span class="grid size-16 shrink-0 place-items-center rounded-2xl border border-slate-200 bg-slate-50 dark:border-white/10 dark:bg-white/5"><img id="tech-modal-icon" src="" alt="" class="size-10"></span>
+          <div>
+            <p id="tech-modal-cat" class="font-mono text-xs font-semibold tracking-[0.2em] text-accent-600 uppercase dark:text-accent-400"></p>
+            <h3 id="tech-modal-name" class="mt-1 text-2xl font-extrabold"></h3>
+          </div>
+        </div>
+        <p class="mt-6 text-xs font-bold tracking-wider text-slate-500 uppercase dark:text-slate-400">¿Qué es?</p>
+        <p id="tech-modal-what" class="mt-1.5 leading-relaxed text-slate-700 dark:text-slate-300"></p>
+        <p class="mt-5 text-xs font-bold tracking-wider text-slate-500 uppercase dark:text-slate-400">¿Cómo lo uso en tu proyecto?</p>
+        <p id="tech-modal-use" class="mt-1.5 leading-relaxed text-slate-700 dark:text-slate-300"></p>
+      </div>
+    </dialog>
+
+    <section id="proyectos" class="relative border-y border-slate-200/70 bg-white/55 py-20 sm:py-28 dark:border-white/5 dark:bg-ink-900/35">
+      <div class="container-x">
+        <div class="mx-auto max-w-3xl text-center">
+          <h2 class="section-title">Proyectos</h2>
+          <div class="led-line mx-auto mt-6 w-40"></div>
+          <p class="mt-6 text-lg text-slate-600 dark:text-slate-400">Sistemas reales, en producción, trabajando todos los días. Entra y pruébalos.</p>
+        </div>
+        <div class="mt-16 space-y-10 lg:space-y-14">
+          <article class="led led-hover panel overflow-hidden lg:grid lg:grid-cols-[1.2fr_0.8fr]" data-gallery>
+            <div class="border-b border-slate-200 bg-slate-100/80 p-4 sm:p-6 lg:border-b-0 dark:border-white/10 dark:bg-ink-950/60 ">
+              <div class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-xl dark:border-white/10 dark:bg-ink-950">
+                <div class="flex items-center gap-1.5 border-b border-slate-200 px-3 py-2.5 dark:border-white/10">
+                  <span class="size-2.5 rounded-full bg-red-400/80"></span><span class="size-2.5 rounded-full bg-amber-400/80"></span><span class="size-2.5 rounded-full bg-emerald-400/80"></span>
+                  <span class="ml-2 truncate rounded-md bg-slate-100 px-2.5 py-0.5 font-mono text-[0.68rem] text-slate-500 dark:bg-white/5 dark:text-slate-400">industriasinvictus.com</span>
+                </div>
+                <div class="gallery-stage relative touch-pan-y select-none">
+                  <img data-gallery-main src="/assets/img/proyectos/invictus.webp" alt="E-commerce con panel administrativo: Inicio" width="1280" height="664" class="block aspect-[1900/985] w-full cursor-zoom-in object-cover object-left-top transition-opacity duration-300" loading="lazy" draggable="false" title="Toca para ampliar">
+                  <button type="button" data-gallery-prev class="gallery-btn absolute top-1/2 left-2 -translate-y-1/2 sm:left-3" aria-label="Imagen anterior"><svg class="size-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m15 6-6 6 6 6"/></svg></button>
+                  <button type="button" data-gallery-next class="gallery-btn absolute top-1/2 right-2 -translate-y-1/2 sm:right-3" aria-label="Imagen siguiente"><svg class="size-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m9 6 6 6-6 6"/></svg></button>
+                  <button type="button" data-gallery-zoom class="gallery-btn absolute top-2 right-2 sm:top-3 sm:right-3" aria-label="Ver en pantalla completa"><svg class="size-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+                  <span data-gallery-count class="absolute bottom-2 left-2 rounded-md bg-ink-950/75 px-2 py-0.5 font-mono text-xs text-white backdrop-blur sm:bottom-3 sm:left-3">1 / 4</span>
+                </div>
+              </div>
+              <div class="mt-3 grid grid-cols-4 gap-2 sm:gap-3"><button type="button" class="gallery-thumb group/thumb overflow-hidden rounded-lg border-2 border-brand-400 shadow-[0_0_14px_-3px_rgb(var(--g1)/0.8)] transition" data-src="/assets/img/proyectos/invictus.webp" data-alt="E-commerce con panel administrativo: Inicio" aria-label="Ver Inicio" aria-pressed="true"><img src="/assets/img/proyectos/invictus-thumb.webp" alt="" width="320" height="166" class="block aspect-[1900/985] w-full object-cover object-left-top" loading="lazy"><span class="block bg-slate-100 py-1 text-center font-mono text-[0.6rem] text-slate-600 dark:bg-white/5 dark:text-slate-400">Inicio</span></button><button type="button" class="gallery-thumb group/thumb overflow-hidden rounded-lg border-2 border-transparent opacity-70 hover:opacity-100 transition" data-src="/assets/img/proyectos/invictus-catalogo.webp" data-alt="E-commerce con panel administrativo: Catálogo" aria-label="Ver Catálogo" aria-pressed="false"><img src="/assets/img/proyectos/invictus-catalogo-thumb.webp" alt="" width="320" height="166" class="block aspect-[1900/985] w-full object-cover object-left-top" loading="lazy"><span class="block bg-slate-100 py-1 text-center font-mono text-[0.6rem] text-slate-600 dark:bg-white/5 dark:text-slate-400">Catálogo</span></button><button type="button" class="gallery-thumb group/thumb overflow-hidden rounded-lg border-2 border-transparent opacity-70 hover:opacity-100 transition" data-src="/assets/img/proyectos/invictus-acceso.webp" data-alt="E-commerce con panel administrativo: Acceso por roles" aria-label="Ver Acceso por roles" aria-pressed="false"><img src="/assets/img/proyectos/invictus-acceso-thumb.webp" alt="" width="320" height="166" class="block aspect-[1900/985] w-full object-cover object-left-top" loading="lazy"><span class="block bg-slate-100 py-1 text-center font-mono text-[0.6rem] text-slate-600 dark:bg-white/5 dark:text-slate-400">Acceso por roles</span></button><button type="button" class="gallery-thumb group/thumb overflow-hidden rounded-lg border-2 border-transparent opacity-70 hover:opacity-100 transition" data-src="/assets/img/proyectos/invictus-panel.webp" data-alt="E-commerce con panel administrativo: Panel" aria-label="Ver Panel" aria-pressed="false"><img src="/assets/img/proyectos/invictus-panel-thumb.webp" alt="" width="320" height="166" class="block aspect-[1900/985] w-full object-cover object-left-top" loading="lazy"><span class="block bg-slate-100 py-1 text-center font-mono text-[0.6rem] text-slate-600 dark:bg-white/5 dark:text-slate-400">Panel</span></button></div>
+            </div>
+            <div class="flex flex-col p-6 sm:p-8">
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <p class="text-xs font-semibold text-brand-600 dark:text-brand-300">E-commerce · Manufactura</p>
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-accent-500/10 px-2 py-0.5 font-mono text-[0.65rem] font-bold tracking-wider text-accent-700 uppercase dark:text-accent-300"><span class="led-dot size-1.5 rounded-full bg-accent-400 text-accent-400"></span>En línea</span>
+              </div>
+              <h3 class="mt-2 text-2xl font-extrabold sm:text-3xl">E-commerce con panel administrativo</h3>
+              <p class="mt-1 font-mono text-sm text-accent-700 dark:text-accent-300">Cliente: Industrias Invictus Crane</p>
+              <p class="mt-3 leading-relaxed text-slate-600 dark:text-slate-400">Tienda en línea para un fabricante mexicano de grúas y equipos de rescate, con un panel desde el que la empresa administra todo su sitio sin necesidad de un programador.</p>
+              <ul class="mt-5 space-y-2 text-sm text-slate-700 dark:text-slate-300">
+                  <li class="flex gap-2"><svg class="mt-0.5 size-4 shrink-0 text-accent-500" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4.5 4.5L19 7"/></svg>Tienda en línea con carrito y pagos con Mercado Pago</li>
+                  <li class="flex gap-2"><svg class="mt-0.5 size-4 shrink-0 text-accent-500" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4.5 4.5L19 7"/></svg>Catálogo de equipos en vista cuadrícula y libro, con cotización por WhatsApp</li>
+                  <li class="flex gap-2"><svg class="mt-0.5 size-4 shrink-0 text-accent-500" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4.5 4.5L19 7"/></svg>Panel para agregar productos y cambiar los colores y temas del sitio</li>
+                  <li class="flex gap-2"><svg class="mt-0.5 size-4 shrink-0 text-accent-500" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4.5 4.5L19 7"/></svg>Consulta de ventas, reportes y gráficas</li>
+                  <li class="flex gap-2"><svg class="mt-0.5 size-4 shrink-0 text-accent-500" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4.5 4.5L19 7"/></svg>Edición del carrusel, el video de "Nosotros" y la línea del tiempo</li>
+                  <li class="flex gap-2"><svg class="mt-0.5 size-4 shrink-0 text-accent-500" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4.5 4.5L19 7"/></svg>Accesos por roles: Administrador, Ventas y Marketing</li>
+              </ul>
+              
+              <ul class="mt-6 mb-7 flex flex-wrap gap-1.5" aria-label="Tecnologías"><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">Spring Boot</li><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">Spring Security</li><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">PostgreSQL</li><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">AWS S3</li><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">Mercado Pago</li><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">Docker</li><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">Nginx</li><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">UFW</li><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">Fail2ban</li><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">Kali Linux</li><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">Nmap</li><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">OWASP ZAP</li></ul>
+              <a href="https://industriasinvictus.com" target="_blank" rel="noopener" class="btn-outline mt-auto w-full !py-3 text-sm sm:w-auto sm:self-start">Visitar sitio <svg class="size-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6m0-6-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+            </div>
+          </article>
+          <article class="led led-hover panel overflow-hidden lg:grid lg:grid-cols-[1.2fr_0.8fr]" data-gallery>
+            <div class="border-b border-slate-200 bg-slate-100/80 p-4 sm:p-6 lg:border-b-0 dark:border-white/10 dark:bg-ink-950/60 lg:order-2">
+              <div class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-xl dark:border-white/10 dark:bg-ink-950">
+                <div class="flex items-center gap-1.5 border-b border-slate-200 px-3 py-2.5 dark:border-white/10">
+                  <span class="size-2.5 rounded-full bg-red-400/80"></span><span class="size-2.5 rounded-full bg-amber-400/80"></span><span class="size-2.5 rounded-full bg-emerald-400/80"></span>
+                  <span class="ml-2 truncate rounded-md bg-slate-100 px-2.5 py-0.5 font-mono text-[0.68rem] text-slate-500 dark:bg-white/5 dark:text-slate-400">venussm.com</span>
+                </div>
+                <div class="gallery-stage relative touch-pan-y select-none">
+                  <img data-gallery-main src="/assets/img/proyectos/venus.webp" alt="E-commerce con panel personalizable: Inicio" width="1280" height="664" class="block aspect-[1900/985] w-full cursor-zoom-in object-cover object-left-top transition-opacity duration-300" loading="lazy" draggable="false" title="Toca para ampliar">
+                  <button type="button" data-gallery-prev class="gallery-btn absolute top-1/2 left-2 -translate-y-1/2 sm:left-3" aria-label="Imagen anterior"><svg class="size-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m15 6-6 6 6 6"/></svg></button>
+                  <button type="button" data-gallery-next class="gallery-btn absolute top-1/2 right-2 -translate-y-1/2 sm:right-3" aria-label="Imagen siguiente"><svg class="size-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m9 6 6 6-6 6"/></svg></button>
+                  <button type="button" data-gallery-zoom class="gallery-btn absolute top-2 right-2 sm:top-3 sm:right-3" aria-label="Ver en pantalla completa"><svg class="size-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+                  <span data-gallery-count class="absolute bottom-2 left-2 rounded-md bg-ink-950/75 px-2 py-0.5 font-mono text-xs text-white backdrop-blur sm:bottom-3 sm:left-3">1 / 3</span>
+                </div>
+              </div>
+              <div class="mt-3 grid grid-cols-3 gap-2 sm:gap-3"><button type="button" class="gallery-thumb group/thumb overflow-hidden rounded-lg border-2 border-brand-400 shadow-[0_0_14px_-3px_rgb(var(--g1)/0.8)] transition" data-src="/assets/img/proyectos/venus.webp" data-alt="E-commerce con panel personalizable: Inicio" aria-label="Ver Inicio" aria-pressed="true"><img src="/assets/img/proyectos/venus-thumb.webp" alt="" width="320" height="166" class="block aspect-[1900/985] w-full object-cover object-left-top" loading="lazy"><span class="block bg-slate-100 py-1 text-center font-mono text-[0.6rem] text-slate-600 dark:bg-white/5 dark:text-slate-400">Inicio</span></button><button type="button" class="gallery-thumb group/thumb overflow-hidden rounded-lg border-2 border-transparent opacity-70 hover:opacity-100 transition" data-src="/assets/img/proyectos/venus-catalogo.webp" data-alt="E-commerce con panel personalizable: Catálogo" aria-label="Ver Catálogo" aria-pressed="false"><img src="/assets/img/proyectos/venus-catalogo-thumb.webp" alt="" width="320" height="166" class="block aspect-[1900/985] w-full object-cover object-left-top" loading="lazy"><span class="block bg-slate-100 py-1 text-center font-mono text-[0.6rem] text-slate-600 dark:bg-white/5 dark:text-slate-400">Catálogo</span></button><button type="button" class="gallery-thumb group/thumb overflow-hidden rounded-lg border-2 border-transparent opacity-70 hover:opacity-100 transition" data-src="/assets/img/proyectos/venus-panel.webp" data-alt="E-commerce con panel personalizable: Panel" aria-label="Ver Panel" aria-pressed="false"><img src="/assets/img/proyectos/venus-panel-thumb.webp" alt="" width="320" height="166" class="block aspect-[1900/985] w-full object-cover object-left-top" loading="lazy"><span class="block bg-slate-100 py-1 text-center font-mono text-[0.6rem] text-slate-600 dark:bg-white/5 dark:text-slate-400">Panel</span></button></div>
+            </div>
+            <div class="flex flex-col p-6 sm:p-8">
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <p class="text-xs font-semibold text-brand-600 dark:text-brand-300">E-commerce · Moda</p>
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-accent-500/10 px-2 py-0.5 font-mono text-[0.65rem] font-bold tracking-wider text-accent-700 uppercase dark:text-accent-300"><span class="led-dot size-1.5 rounded-full bg-accent-400 text-accent-400"></span>En línea</span>
+              </div>
+              <h3 class="mt-2 text-2xl font-extrabold sm:text-3xl">E-commerce con panel personalizable</h3>
+              <p class="mt-1 font-mono text-sm text-accent-700 dark:text-accent-300">Cliente: Venus Fashion Boutique</p>
+              <p class="mt-3 leading-relaxed text-slate-600 dark:text-slate-400">Tienda en línea para una boutique de ropa y accesorios para dama, con un panel desde el que el equipo administra su inventario y personaliza la tienda.</p>
+              <ul class="mt-5 space-y-2 text-sm text-slate-700 dark:text-slate-300">
+                  <li class="flex gap-2"><svg class="mt-0.5 size-4 shrink-0 text-accent-500" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4.5 4.5L19 7"/></svg>Catálogo de casi 200 productos con búsqueda y filtros</li>
+                  <li class="flex gap-2"><svg class="mt-0.5 size-4 shrink-0 text-accent-500" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4.5 4.5L19 7"/></svg>Carrito y apartado de prendas por WhatsApp</li>
+                  <li class="flex gap-2"><svg class="mt-0.5 size-4 shrink-0 text-accent-500" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4.5 4.5L19 7"/></svg>Panel para dar de alta prendas con tallas, colores y hasta 6 fotos</li>
+                  <li class="flex gap-2"><svg class="mt-0.5 size-4 shrink-0 text-accent-500" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4.5 4.5L19 7"/></svg>Personalización de la tienda desde el panel: colores y efectos</li>
+                  <li class="flex gap-2"><svg class="mt-0.5 size-4 shrink-0 text-accent-500" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4.5 4.5L19 7"/></svg>Modo oscuro, SEO local y gestión de cuentas del equipo</li>
+              </ul>
+              
+              <ul class="mt-6 mb-7 flex flex-wrap gap-1.5" aria-label="Tecnologías"><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">Spring Boot</li><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">Spring Security</li><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">PostgreSQL</li><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">AWS S3</li><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">JavaScript</li><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">Docker</li><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">Nginx</li></ul>
+              <a href="https://venussm.com" target="_blank" rel="noopener" class="btn-outline mt-auto w-full !py-3 text-sm sm:w-auto sm:self-start">Visitar sitio <svg class="size-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6m0-6-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+            </div>
+          </article>
+          <article class="led led-hover panel overflow-hidden lg:grid lg:grid-cols-[1.2fr_0.8fr]" data-gallery>
+            <div class="border-b border-slate-200 bg-slate-100/80 p-4 sm:p-6 lg:border-b-0 dark:border-white/10 dark:bg-ink-950/60 ">
+              <div class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-xl dark:border-white/10 dark:bg-ink-950">
+                <div class="flex items-center gap-1.5 border-b border-slate-200 px-3 py-2.5 dark:border-white/10">
+                  <span class="size-2.5 rounded-full bg-red-400/80"></span><span class="size-2.5 rounded-full bg-amber-400/80"></span><span class="size-2.5 rounded-full bg-emerald-400/80"></span>
+                  <span class="ml-2 truncate rounded-md bg-slate-100 px-2.5 py-0.5 font-mono text-[0.68rem] text-slate-500 dark:bg-white/5 dark:text-slate-400">alanpolo.dev</span>
+                </div>
+                <div class="gallery-stage relative touch-pan-y select-none">
+                  <img data-gallery-main src="/assets/img/proyectos/portafolio.webp" alt="alanpolo.dev: Modo oscuro" width="1280" height="664" class="block aspect-[1900/985] w-full cursor-zoom-in object-cover object-left-top transition-opacity duration-300" loading="lazy" draggable="false" title="Toca para ampliar">
+                  <button type="button" data-gallery-prev class="gallery-btn absolute top-1/2 left-2 -translate-y-1/2 sm:left-3" aria-label="Imagen anterior"><svg class="size-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m15 6-6 6 6 6"/></svg></button>
+                  <button type="button" data-gallery-next class="gallery-btn absolute top-1/2 right-2 -translate-y-1/2 sm:right-3" aria-label="Imagen siguiente"><svg class="size-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m9 6 6 6-6 6"/></svg></button>
+                  <button type="button" data-gallery-zoom class="gallery-btn absolute top-2 right-2 sm:top-3 sm:right-3" aria-label="Ver en pantalla completa"><svg class="size-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+                  <span data-gallery-count class="absolute bottom-2 left-2 rounded-md bg-ink-950/75 px-2 py-0.5 font-mono text-xs text-white backdrop-blur sm:bottom-3 sm:left-3">1 / 3</span>
+                </div>
+              </div>
+              <div class="mt-3 grid grid-cols-3 gap-2 sm:gap-3"><button type="button" class="gallery-thumb group/thumb overflow-hidden rounded-lg border-2 border-brand-400 shadow-[0_0_14px_-3px_rgb(var(--g1)/0.8)] transition" data-src="/assets/img/proyectos/portafolio.webp" data-alt="alanpolo.dev: Modo oscuro" aria-label="Ver Modo oscuro" aria-pressed="true"><img src="/assets/img/proyectos/portafolio-thumb.webp" alt="" width="320" height="166" class="block aspect-[1900/985] w-full object-cover object-left-top" loading="lazy"><span class="block bg-slate-100 py-1 text-center font-mono text-[0.6rem] text-slate-600 dark:bg-white/5 dark:text-slate-400">Modo oscuro</span></button><button type="button" class="gallery-thumb group/thumb overflow-hidden rounded-lg border-2 border-transparent opacity-70 hover:opacity-100 transition" data-src="/assets/img/proyectos/portafolio-claro.webp" data-alt="alanpolo.dev: Modo claro" aria-label="Ver Modo claro" aria-pressed="false"><img src="/assets/img/proyectos/portafolio-claro-thumb.webp" alt="" width="320" height="166" class="block aspect-[1900/985] w-full object-cover object-left-top" loading="lazy"><span class="block bg-slate-100 py-1 text-center font-mono text-[0.6rem] text-slate-600 dark:bg-white/5 dark:text-slate-400">Modo claro</span></button><button type="button" class="gallery-thumb group/thumb overflow-hidden rounded-lg border-2 border-transparent opacity-70 hover:opacity-100 transition" data-src="/assets/img/proyectos/portafolio-tecnologias.webp" data-alt="alanpolo.dev: Tecnologías" aria-label="Ver Tecnologías" aria-pressed="false"><img src="/assets/img/proyectos/portafolio-tecnologias-thumb.webp" alt="" width="320" height="166" class="block aspect-[1900/985] w-full object-cover object-left-top" loading="lazy"><span class="block bg-slate-100 py-1 text-center font-mono text-[0.6rem] text-slate-600 dark:bg-white/5 dark:text-slate-400">Tecnologías</span></button></div>
+            </div>
+            <div class="flex flex-col p-6 sm:p-8">
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <p class="text-xs font-semibold text-brand-600 dark:text-brand-300">Marca personal · Este sitio</p>
+                <span class="inline-flex items-center gap-1.5 rounded-full bg-accent-500/10 px-2 py-0.5 font-mono text-[0.65rem] font-bold tracking-wider text-accent-700 uppercase dark:text-accent-300"><span class="led-dot size-1.5 rounded-full bg-accent-400 text-accent-400"></span>En línea</span>
+              </div>
+              <h3 class="mt-2 text-2xl font-extrabold sm:text-3xl">alanpolo.dev</h3>
+              <p class="mt-1 font-mono text-sm text-accent-700 dark:text-accent-300">Proyecto personal</p>
+              <p class="mt-3 leading-relaxed text-slate-600 dark:text-slate-400">Este mismo portafolio: un sitio estático con estilo LED, 4 paletas de color, animaciones ligeras y cuidado en cada detalle.</p>
+              <ul class="mt-5 space-y-2 text-sm text-slate-700 dark:text-slate-300">
+                  <li class="flex gap-2"><svg class="mt-0.5 size-4 shrink-0 text-accent-500" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4.5 4.5L19 7"/></svg>4 paletas de color, modo claro y oscuro con transición circular</li>
+                  <li class="flex gap-2"><svg class="mt-0.5 size-4 shrink-0 text-accent-500" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4.5 4.5L19 7"/></svg>Efectos de sonido con opción de silenciar</li>
+                  <li class="flex gap-2"><svg class="mt-0.5 size-4 shrink-0 text-accent-500" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4.5 4.5L19 7"/></svg>Órbita de tecnologías animada y galerías con zoom</li>
+                  <li class="flex gap-2"><svg class="mt-0.5 size-4 shrink-0 text-accent-500" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4.5 4.5L19 7"/></svg>Contacto protegido contra bots</li>
+              </ul>
+              
+              <ul class="mt-6 mb-7 flex flex-wrap gap-1.5" aria-label="Tecnologías"><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">HTML</li><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">Tailwind CSS 4</li><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">JavaScript</li><li class="rounded-md border border-slate-200 px-2 py-0.5 font-mono text-[0.7rem] text-slate-600 dark:border-white/10 dark:text-slate-300">GitHub Pages</li></ul>
+              
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cv" class="relative py-16 sm:py-20">
+      <div class="container-x">
+        <div class="led led-always led-glow panel mx-auto flex max-w-4xl flex-col items-center gap-8 p-8 text-center sm:p-12 lg:flex-row lg:text-left">
+          <span class="grid size-20 shrink-0 place-items-center rounded-2xl border border-brand-400/40 bg-brand-500/10 text-brand-600 shadow-[0_0_24px_-4px_rgb(var(--g1)/0.7)] dark:text-brand-300">
+            <svg class="size-10" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path stroke-linecap="round" stroke-linejoin="round" d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+          </span>
+          <div class="flex-1">
+            <h2 class="sub-title text-3xl sm:text-4xl">¿Quieres conocer mi <span class="text-led-gradient">trayectoria completa?</span></h2>
+            <p class="mt-3 text-lg text-slate-600 dark:text-slate-400">Descarga mi currículum con mi experiencia, formación, proyectos y tecnologías.</p>
+          </div>
+          <a href="/cv/Alan%20Polo%20Meneses%20-%20CV.pdf" download="Alan Polo Meneses - CV.pdf" id="cv-btn" class="btn-led shrink-0 !px-7 !py-4 text-base">
+            <svg class="size-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>
+            Descargar CV
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="relative py-20 sm:py-28">
+      <div class="container-x">
+        <div class="mx-auto max-w-3xl text-center">
+          <h2 class="section-title">Contacto</h2>
+          <p class="neon-blue mt-4 font-display text-2xl font-extrabold tracking-tight sm:text-4xl">Encendamos tu proyecto</p>
+          <div class="led-line mx-auto mt-6 w-40"></div>
+          <p class="mt-8 text-lg leading-relaxed text-slate-600 dark:text-slate-400">Cuéntame qué necesitas y te respondo con una propuesta clara: qué incluye, cuánto cuesta y en cuánto tiempo.</p>
+        </div>
+
+        <div class="mx-auto mt-12 grid max-w-3xl gap-5 sm:grid-cols-2">
+          <div class="service-card panel flex h-full flex-col items-center p-8 text-center" style="--i:0">
+            <span class="grid size-16 place-items-center rounded-2xl bg-[#25d366]/15 text-[#15803d] dark:text-[#4ade80]"><svg class="size-8" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.5-.3Z"/></svg></span>
+            <h3 class="mt-5 text-2xl font-extrabold">WhatsApp</h3>
+            <p class="mt-2 text-slate-600 dark:text-slate-400">La forma más rápida de platicar sobre tu proyecto.</p>
+            <div class="mt-6 flex w-full flex-col gap-2 sm:flex-row sm:justify-center">
+              <a href="#contacto" data-contact="w" target="_blank" rel="noopener" class="btn-led !px-4 !py-2.5 text-sm">Abrir WhatsApp</a>
+              <button type="button" class="copy-btn btn-outline !px-4 !py-2.5 text-sm" data-copy="w"><svg class="size-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path stroke-linecap="round" stroke-linejoin="round" d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span aria-live="polite">Copiar número</span></button>
+            </div>
+          </div>
+          <div class="service-card panel flex h-full flex-col items-center p-8 text-center" style="--i:2">
+            <span class="grid size-16 place-items-center rounded-2xl bg-brand-500/15 text-brand-700 dark:text-brand-300"><svg class="size-8" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path stroke-linecap="round" stroke-linejoin="round" d="m3 7 9 6 9-6"/></svg></span>
+            <h3 class="mt-5 text-2xl font-extrabold">Correo</h3>
+            <p class="mt-2 text-slate-600 dark:text-slate-400">Ideal para propuestas detalladas y documentos.</p>
+            <div class="mt-6 flex w-full flex-col gap-2 sm:flex-row sm:justify-center">
+              <a href="#contacto" data-contact="m"  class="btn-led !px-4 !py-2.5 text-sm">Escribir correo</a>
+              <button type="button" class="copy-btn btn-outline !px-4 !py-2.5 text-sm" data-copy="m"><svg class="size-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path stroke-linecap="round" stroke-linejoin="round" d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span aria-live="polite">Copiar correo</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="lightbox" aria-label="Vista ampliada del proyecto">
+    <button type="button" data-lb-close class="gallery-btn absolute top-4 right-4 z-10" aria-label="Cerrar"><svg class="size-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <button type="button" data-lb-prev class="gallery-btn absolute top-1/2 left-3 z-10 -translate-y-1/2 sm:left-6" aria-label="Imagen anterior"><svg class="size-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m15 6-6 6 6 6"/></svg></button>
+    <figure class="flex w-full flex-col items-center px-3 sm:px-24">
+      <img id="lb-img" src="" alt="" class="max-h-[80dvh] w-auto max-w-full rounded-xl border border-white/10 shadow-[0_0_70px_-12px_rgb(var(--g1)/0.55)]" draggable="false">
+      <figcaption id="lb-cap" class="mt-4 text-center font-mono text-sm text-slate-300"></figcaption>
+    </figure>
+    <button type="button" data-lb-next class="gallery-btn absolute top-1/2 right-3 z-10 -translate-y-1/2 sm:right-6" aria-label="Imagen siguiente"><svg class="size-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m9 6 6 6-6 6"/></svg></button>
+  </dialog>
+
+  <footer class="border-t border-slate-200 py-8 dark:border-white/10">
+    <div class="container-x text-center text-sm text-slate-500 dark:text-slate-400">
+      <p>© <span id="year">2026</span> Alan Polo Meneses · Desarrollador Web Full Stack</p>
+    </div>
+  </footer>
+
+  <div class="fixed right-4 bottom-4 z-40 flex flex-col items-center gap-4 sm:right-6 sm:bottom-6">
+    <button id="to-top" type="button" aria-label="Volver arriba" class="float-y pointer-events-none relative grid size-14 translate-y-4 place-items-center rounded-full bg-white text-ink-900 opacity-0 shadow-[0_0_24px_-6px_rgb(var(--g1)/0.8)] transition duration-300 hover:-translate-y-1 dark:bg-ink-800 dark:text-white">
+      <svg class="to-top-ring absolute inset-0 size-14 -rotate-90" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-opacity="0.12" stroke-width="2.5"/>
+        <circle id="to-top-progress" cx="24" cy="24" r="22" fill="none" stroke="url(#ring-grad)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="138.2" stroke-dashoffset="138.2"/>
+        <defs><linearGradient id="ring-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color: var(--color-brand-400)"/><stop offset="1" style="stop-color: var(--color-accent-400)"/></linearGradient></defs>
+      </svg>
+      <svg class="relative size-6" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 19V5m0 0-6 6m6-6 6 6"/></svg>
+    </button>
+    <a href="#contacto" data-contact="w" target="_blank" rel="noopener" aria-label="Escríbeme por WhatsApp" class="float-y relative grid size-16 place-items-center rounded-full bg-[#25d366] text-white shadow-[0_0_30px_-4px_rgb(37_211_102/0.85)] transition duration-300 [animation-delay:-3s] hover:scale-110 sm:size-[4.5rem]">
+      <span class="absolute inset-0 animate-ping rounded-full bg-[#25d366] opacity-30 motion-reduce:hidden"></span>
+      <svg class="relative size-8 sm:size-9" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.5-.3Z"/></svg>
+    </a>
+  </div>
+
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>
